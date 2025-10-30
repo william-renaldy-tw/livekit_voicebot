@@ -1,0 +1,23 @@
+[project]
+name = "livekit-voicebot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "livekit==1.0.17",
+    "livekit-agents==1.2.16",
+    "livekit-api==1.0.7",
+    "livekit-blingfire==1.0.0",
+    "livekit-plugins-deepgram==1.2.16",
+    "livekit-plugins-google==1.2.16",
+    "livekit-plugins-silero==1.2.16",
+    "livekit-protocol==1.0.8",
+    "livekit-plugins-elevenlabs==1.2.16",
+    "livekit-plugins-openai==1.2.16",
+    "python-dotenv",
+    "av",
+    "fastapi>=0.120.1",
+    "pysimplegui>=5.0.8.3",
+    "streamlit>=1.50.0",
+]
